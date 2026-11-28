@@ -81,6 +81,7 @@
 | `select-ios-build-device` | `xcodebuild` 的目的地：优先设备 `00008150-001A69800138401C`，没有则用一台 iPhone 17 模拟器。 |
 | `iphone-use` | 用 PUA 操作一台真实 iPhone：导航、点击、输入、滚动、采集列表。 |
 | `iphone-use-setup` | 在这台 iPhone 上安装、签名并启动 PUA；处理 USB、Xcode 和签名过期。 |
+| `midscene-ios` | 启动 WDA，使用 Midscene iOS Playground，或创建和运行 iOS E2E 测试项目。 |
 
 **Orca 和会话**
 
@@ -106,7 +107,9 @@
 | `xcode-mcp-build` | 用 Xcode mcpbridge 编译 iOS 工程并看日志。 |
 | `iphone-use` | 操作真实 iPhone。 |
 | `iphone-use-setup` | 把 iPhone 上的 PUA 服务装好并拉到 READY。 |
+| `midscene-ios` | 启动 WDA、运行 Midscene iOS Playground、创建 iOS E2E 测试项目。 |
 | `skill-hub-contributor` | 把本地现成技能入库到 app-docs 的 Skill Hub：更新文档、ZIP 和 registry，先做本地提交，确认后才 push。 |
+| `debug-rn-runtime-locally` | 以 NBMotorSetMore 等业务模块为宿主本地联调 rn-runtime：切 `file:` 引用、构建同步、Metro 和鸿蒙真机验证、量桥调用与线程、发布后切回。 |
 
 ### 工程实践
 
